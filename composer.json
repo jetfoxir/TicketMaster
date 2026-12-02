@@ -1,0 +1,19 @@
+
+{
+    "name": "jetfoxir/ticketmaster",
+    "description": "TicketMaster - Ticket Management System",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "App/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
