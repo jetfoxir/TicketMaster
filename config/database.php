@@ -6,3 +6,5 @@ return [
     'password' => $_ENV['DB_PASS'] ?? 'secret',
     'charset'  => 'utf8mb4',
 ];
+
+//end
